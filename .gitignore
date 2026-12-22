@@ -1,0 +1,48 @@
+# Visual Studio and NuGet
+.vs/
+[Bb]in/
+[Oo]bj/
+packages/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.nupkg
+TestResults/
+Backups/
+
+# Local SDKs, build products and diagnostic files
+*.dll
+*.exe
+*.pdb
+*.lib
+*.log
+*.dmp
+*.bak
+*.zip
+*.7z
+*.rar
+
+# Camera data, machine calibration and shape models
+ShapeModel/
+*.shm
+*.tup
+*.ini
+*.hobj
+*.hdev
+*.bmp
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.png
+!VisionMotionPlatform/Resources/*.png
+
+# Local credentials and licenses
+.env
+.env.*
+*.lic
+*.pfx
+*.key
+*.pem
